@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RenoiseScriptingTool doc_version="0">
+  <Name>Human Hats</Name>
+  <Id>com.star.HumanHats</Id>
+  <Version>1.0.0</Version>
+  <ApiVersion>6</ApiVersion>
+  <Author>star</Author>
+  <Description>Humanize hihat tracks with per-step velocity patterns, deviance randomization, and delay variance.</Description>
+  <Category>Pattern</Category>
+</RenoiseScriptingTool>
